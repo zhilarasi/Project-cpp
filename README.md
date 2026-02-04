@@ -102,6 +102,24 @@ A comprehensive collection of advanced C++ programming concepts, patterns, and b
 
 ### Build Instructions
 
+#### Quick Start (Linux/macOS)
+The easiest way to build and run examples:
+
+```bash
+# Make the script executable (first time only)
+chmod +x run_examples.sh
+
+# Run the interactive menu
+./run_examples.sh
+
+# Or run a specific example directly
+./run_examples.sh smart_pointers
+
+# Or run all examples
+./run_examples.sh all
+```
+
+#### Manual Build
 ```bash
 # Clone the repository
 git clone https://github.com/zhilarasi/Project-cpp.git
