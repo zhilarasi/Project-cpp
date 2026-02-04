@@ -1,0 +1,63 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+*.la
+*.lo
+
+# Executables (in build directory)
+*.exe
+*.out
+*.app
+/build/move_semantics
+/build/smart_pointers
+/build/template_metaprogramming
+/build/modern_cpp
+/build/stl_algorithms
+/build/concurrency
+/build/raii
+/build/design_patterns
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+/tmp/
+
+# CodeQL build artifacts
+_codeql_build_dir/
+_codeql_detected_source_root
