@@ -24,18 +24,18 @@ out/
 *.la
 *.lo
 
-# Executables
+# Executables (in build directory)
 *.exe
 *.out
 *.app
-move_semantics
-smart_pointers
-template_metaprogramming
-modern_cpp
-stl_algorithms
-concurrency
-raii
-design_patterns
+/build/move_semantics
+/build/smart_pointers
+/build/template_metaprogramming
+/build/modern_cpp
+/build/stl_algorithms
+/build/concurrency
+/build/raii
+/build/design_patterns
 
 # CMake
 CMakeCache.txt
